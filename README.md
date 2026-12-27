@@ -26,7 +26,7 @@ I have a Bachelor's degree 🎓 in Computer Science from the ***State University
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cs,cpp,git,flutter,html,css,java,python,bootstrap,postgres,php,laravel,figma,ps,react,nodejs,js,ts,nextjs,vercel,vue,tailwind&theme=light&perline=8" />
+    <img src="https://skillicons.dev/icons?i=c,cs,cpp,git,flutter,html,css,java,python,bootstrap,postgres,php,laravel,figma,ps,react,nodejs,js,ts,nextjs,vercel,vue,tailwind,swift&theme=light&perline=8" />
   </a>
 </p>
 
